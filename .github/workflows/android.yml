@@ -21,7 +21,7 @@ jobs:
           java-version: '17'
 
       - name: Set up Android
-        uses: android-actions/setup-android@v3
+        
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -42,4 +42,3 @@ jobs:
           name: FRIDAY-APK
           path: project/**/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-

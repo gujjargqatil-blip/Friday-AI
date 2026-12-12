@@ -1,4 +1,3 @@
-
 name: Build FRIDAY APK
 
 on:
@@ -34,3 +33,4 @@ jobs:
           echo "PROJECT_DIR=$(find project -name settings.gradle -o -name settings.gradle.kts | head -1 | xargs dirname)" >> $GITHUB_ENV
 
       - name: Build APK
+
